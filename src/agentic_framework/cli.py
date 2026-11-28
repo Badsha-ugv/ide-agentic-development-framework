@@ -41,6 +41,8 @@ from agentic_framework.exceptions import (
 from agentic_framework.providers import list_providers
 from agentic_framework.requirements_manager import RequirementsManager, ScreenshotManager
 
+import utils.transport
+import utils.session
 app = typer.Typer(
     name="adt",
     help="Local-first agentic development workflow tooling.",
